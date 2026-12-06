@@ -62,5 +62,4 @@ Typischer Aufschlag für Strömung (1-2 kn Nordsee-Ströme ), Wind (Gegenwind 20
     file="Hamburg-Lymington.gpx"
     show-route-selector=false
     elevation-info=false
-    show-unit-toggle=true
 >}}

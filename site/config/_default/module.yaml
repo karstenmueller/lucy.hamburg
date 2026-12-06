@@ -1,5 +1,5 @@
 disable: false
 
 imports:
-  - path: "github.com/nunocoracao/blowfish/v2"
+  - path: "github.com/nunocoracao/blowfish/v3"
   - path: "github.com/karstenmueller/hugo-gpx-module"

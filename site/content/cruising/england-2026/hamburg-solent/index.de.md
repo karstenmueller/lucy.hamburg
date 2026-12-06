@@ -139,6 +139,5 @@ Peter Skyba
     file="Hamburg - Lymington.gpx"
     show-route-selector=false
     elevation-info=false
-    show-unit-toggle=true
     show-stats=true
 >}}

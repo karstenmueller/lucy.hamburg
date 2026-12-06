@@ -44,7 +44,7 @@ Mooring up again, fatigue washed over me—alongside a quiet, satisfied pride. I
     file="Silverrudder.gpx"
     file2="Silverrudder Anreise.gpx"
     file3="Silverrudder Abreise.gpx"
-    show-select="true"
+    show-route-selector="true"
 >}}
 
 ## Comparison Comfortina 32 vs Contessa 32

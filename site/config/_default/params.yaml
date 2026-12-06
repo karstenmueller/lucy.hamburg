@@ -78,13 +78,15 @@ gpx:
   seaAttr: "Map data: © OpenSeaMap contributors"
 
   # --- Default Toggles ---
-  show-stats: false
+  showStats: false
   elevation: false
-  elevation-info: false
+  speedProfile: false   # Marine mode: speed profile hidden on load, "Profil" button shows it
+  download: false          # Track-Download-Button (📥) ausblenden; pro Post mit download="true" einschaltbar
+  elevationInfo: false
   markers: true
-  show-unit-toggle: true  # Show km/nm toggle button (starts in nm mode)
-  show-seamarks: true    # Show Seamarks overlay option in layer control
-  show-route-selector: false # Show/Hide the route selection panel
+  showUnitToggle: false  # Show km/nm toggle button (starts in nm mode)
+  showSeamarks: true    # Show Seamarks overlay option in layer control
+  showRouteSelector: false # Show/Hide the route selection panel
   
   markerStartColor: "#2ecc71"
   markerEndColor: "#383E42"
