@@ -78,6 +78,5 @@ Only for overview ...
     file="Classic-Channel-Regatta.gpx"
     show-route-selector=false
     elevation-info=false
-    show-unit-toggle=true
     show-seamarks=true
 >}}
