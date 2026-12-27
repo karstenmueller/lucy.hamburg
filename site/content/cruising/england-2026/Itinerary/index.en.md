@@ -35,7 +35,7 @@ The legs are listed under [Planning](#provisional-plan).
 - The route runs west from Hamburg into the Solent and then further west: the West Country, perhaps the Isles of Scilly, perhaps the Channel Islands such as Guernsey and Sark.
 
 - The start and end of my 2026 sailing leave are fixed: departure is in early June, and by the end of August I want to be back home in Hamburg.
-Whether [Lucy](/boat/) will be back in Hamburg too, or remain in England, is still open, which is why the options below exist.
+Whether [Lucy](/en/lucy/boat/) will be back in Hamburg too, or remain in England, is still open, which is why the options below exist.
 
 - On the outward and return passages I would like to sail some longer legs of more than 60 nm, so we will be underway overnight at times. We sail in tidal waters, so it is best to take advantage of the tide and make sure there is enough water under the keel.
 
@@ -53,7 +53,7 @@ And naturally there should be some cruising time as well, to get to know the pla
 Legend:
 - 🤔: number of crew needed.
 - 👍: number already confirmed.
-- **Crew**: who is on board (+ [Karsten](/sailing)).
+- **Crew**: who is on board (+ [Karsten](/en/lucy/sailing/)).
 - Crew change: possible here, and perhaps elsewhere too. For a rough voyage plan, [Rome2Rio](https://www.rome2rio.com) is quite useful.
 
 | **Leg**                                         | **Datum**  | **Ort**      | 🤔  | 👍 | **Crew** | **Notizen**                                                                            |
@@ -68,7 +68,7 @@ Legend:
 |                                                 | 2026-07-05 | Dartmouth    | 2-3 |    |          | Crew change                                                                            |
 | [Channel-Regatta](legs/classic-channel)         | 2026-07-06 | Dartmouth    | 2-3 | 2  | R        | Crew change: Start [Classic Channel Regatta](#classic-channel-regatta)                 |
 |                                                 | 2026-07-16 | Paimpol      | 2-3 | 2  | R        | Ende [Classic Channel Regatta](#classic-channel-regatta)                               |
-| [Paimpol-Plymouth](legs/paimpol-plymouth)       | 2026-07-18 | Plymouth     | 2-3 | 2  | R        | Arrival Plymouth                                                                       |
+| Paimpol-Plymouth                                | 2026-07-18 | Plymouth     | 2-3 | 2  | R        | Arrival Plymouth                                                                       |
 |                                                 | 2026-07-19 | Plymouth     |     |    |          | Crew change                                                                            |
 | [Cruising-WestCountry](legs/west-country)       | 2026-07-19 | Plymouth     | 2   | 2  | B        | Start Cruising WestCountry                                                             |
 |                                                 | 2026-08-16 | Southampton  |     |    |          | Crew change                                                                            |
