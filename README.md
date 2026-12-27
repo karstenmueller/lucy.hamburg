@@ -98,6 +98,17 @@ hugo server -D
 See site/layout/shortcodes/gpx-map.html
 
 
+## Images
+
+A pre-commit hook limits photos over 1 MiB to 2000 px width and removes GPS data
+before they are committed. Activate it once per clone:
+
+~~~shell
+./hooks/setup.sh
+~~~
+
+The original of every changed file is kept in `.git/image-originals/`.
+
 ## terraform
 
 Terraform files in directory "terraform".
