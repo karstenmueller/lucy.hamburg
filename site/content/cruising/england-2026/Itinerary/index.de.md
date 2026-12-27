@@ -37,7 +37,7 @@ Abschnitte siehe [Planung](#vorläufige-planung)
 - Anfang und das Ende meiner Segel Auszeit 2026 stehen fest: los geht es Anfang Juni und Ende August möchte ich wieder zuhause in Hamburg sein.
 Ob dann auch [Lucy](/lucy/boot/) wieder in Hamburg sein wird oder in England bleiben kann steht aber noch nicht fest (deswegen die Varianten unten).
 
-- Ich möchte auf dem Hin- und Rückweg gerne auch längere Strecken (>60 nm) segeln, wir würden also auch mal über Nacht unterwegs sein. Wir segeln in Tidengewässern,  also am besten mit der Strömung und wenn wir genug Wasser unter dem Kiel haben.
+- Ich möchte auf dem Hin- und Rückweg gerne auch längere Strecken (>60 M) segeln, wir würden also auch mal über Nacht unterwegs sein. Wir segeln in Tidengewässern,  also am besten mit der Strömung und wenn wir genug Wasser unter dem Kiel haben.
 
 - Ich wünsche mir einen freundschaftlichen Umgang an Bord. Ich möchte Land und Leute in England und Frankreich kennenlernen und auch einige Regatten segeln. Das dann eher sportlicher, aber immer entspannt.
 
@@ -115,5 +115,5 @@ Siehe [hier](https://www.bednblue.com/sailing-distance-calculator?cruisingSpeed=
 
 - Seemeilen & Tage:
   - 50 Tage auf See (davon 5 Tage als Skipper)
-  - 2.500 Seemeilen (davon mindestens 1.250 sm in Gezeitengewässern)
-  - 5 Passagen über 60 sm (davon 2 als Skipper, 2 mit Nachtfahrt)
+  - 2.500 Seemeilen (davon mindestens 1.250 M in Gezeitengewässern)
+  - 5 Passagen über 60 M (davon 2 als Skipper, 2 mit Nachtfahrt)

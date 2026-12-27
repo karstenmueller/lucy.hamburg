@@ -58,7 +58,7 @@ The regatta starts with two race days off Dartmouth, followed by a crossing to S
 
 ### Navigation notes from Reeds
 
-Plan for neap tide for weaker streams, which are at most 2–3 kn in the channels. Reeds warns of strong tides around Guernsey and Brittany, with an anticlockwise ebb/flood rotation. Dartmouth to St Peter Port is about 110 nm.
+Plan for neap tide for weaker streams, which are at most 2–3 kn in the channels. Reeds warns of strong tides around Guernsey and Brittany, with an anticlockwise ebb/flood rotation. Dartmouth to St Peter Port is about 110 M.
 
 - [Classic Channel Regatta](https://www.classic-channel-regatta.eu)
 - [JCH Rating Certificate Lucy](https://www.jch-online.org/show_certif_OK.php?Nom_Bateau=LUCY+Co+666&lang=anglais)
