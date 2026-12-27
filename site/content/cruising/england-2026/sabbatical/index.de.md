@@ -22,7 +22,7 @@ captions:
 
 Noch träume ich jeden Morgen vom Segeln und brauche beim Aufwachen eine Weile um zu realisieren das ich nicht an Bord bin. Drei Monate lang war ich es, Tag und Nacht. Wieder zuhause ankommen, aber noch nicht im Alltag. Wie auch immer der werden wird... erstmal "neu beginnen". Meine Erlebnisse und Begegnungen habe ich noch nicht verarbeitet, hier einiges von dem, was für mich besonders war.
 
-{{< figure src="route.jpeg" caption="3 Monate Segeln - vieles erlebt und 1950 nm zurückgelegt">}}
+{{< figure src="route.jpeg" caption="3 Monate Segeln - vieles erlebt und 1970 M zurückgelegt">}}
 
 ## Extremer Sommer
 
@@ -34,7 +34,7 @@ Die Klimakrise und deren aktuelle Auswirkungen gehört zu den Themen die ich in 
 
 In die Nacht zu segeln ist wunderschön! Im Idealfall sind alle Vorbereitungen tagsüber getroffen, der Passage Plan berücksichtigt alles Wichtige und die Wetter Vorhersage ist gut. Dann geht die Sonne unter, es kommen immer mehr Sterne zum Vorschein, vielleicht geht auch der Mond auf. Im Morgenlicht ist die neue Bucht oder der neue Hafen gut zu erkennen und bald geht es in die warme Koje.
 
-Ich hatte die Nacht in der Worbarrow Bay geankert und bin ich morgens in die nahegelegene Lulworth Cove gefahren. Nach einigen weiteren Stunden Schlaf habe ich noch etwas gegessen und die nächtliche Fahrt vorbereitet. Nach Ankerauf galt es mit den starken Strömungen bei Selsey Bill klarzukommen. Ich hatte mich bei der Planung für 7 nm Abstand entschieden, weil ich ohnehin quer über die Lyme Bay nach Dartmouth wollte.
+Ich hatte die Nacht in der Worbarrow Bay geankert und bin ich morgens in die nahegelegene Lulworth Cove gefahren. Nach einigen weiteren Stunden Schlaf habe ich noch etwas gegessen und die nächtliche Fahrt vorbereitet. Nach Ankerauf galt es mit den starken Strömungen bei Selsey Bill klarzukommen. Ich hatte mich bei der Planung für 7 M Abstand entschieden, weil ich ohnehin quer über die Lyme Bay nach Dartmouth wollte.
 
 Die Nacht war dank Mond sehr hell, viele Stunden ging es entspannt und geräuschlos durch die Nacht. Der Windpilot hat Lucy gesteuert und ich hatte Zeit die Gedanken schweifen zu lassen, einige kurze Runden Schlaf (mit Wecker) waren sehr erfrischend. Zwischendurch einige Kapitel aus dem Hörbuch zur britischen Gesellschaft und Kultur ("My dear Britain", von Annette Dittert) zu hören war eine schöne Ergänzung zu den Erfahrungen die ich in den letzten Wochen gemacht hatte. Vor dem Sonnenaufgang kam mir ein Delphine sehr nahe und eine ganze Gruppe hat mich lange begleitet.
 
@@ -60,12 +60,10 @@ Wie großartig, frühmorgens in die Mündung des Flusses Dart einzulaufen, das D
 
 ## Zahlen
 
-| Zahl | Beschreibung                        |
-|------|-------------------------------------|
-| 5    | Personen waren mit mir unterwegs    |
-| 90   | Tage war ich an Bord                |
-| 1950 | Nautische Meilen (3610 km) gesegelt |
-| XX   | Tage gesegelt                       |
-| XX   | Liter Diesel verbrannt              |
+| Zahl    | Beschreibung                        |
+|---------|-------------------------------------|
+| 5       | Personen waren mit mir unterwegs    |
+| 54 / 36 | Segeltage / Liegetage               |
+| 1970    | Nautische Meilen (3650 km) gesegelt |
 
 {{< figure src="featured.jpeg" caption="Glückliches Segeln im Solent - in der Hitzewelle 2026 scheint fast immer die Sonne">}}

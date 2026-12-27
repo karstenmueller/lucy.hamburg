@@ -57,7 +57,7 @@ Die Regatta beginnt mit zwei Renn Tagen vor Dartmouth, gefolgt von einer Überfa
 
 ### Navigationstipps aus Reeds
 
-Plane mit Neap-Tide für schwächere Ströme (max. 2-3 kn in Kanälen). Reeds warnt vor starken Gezeiten um Guernsey und Bretagne (Ebbe/Flut-Rotation anti-uhrzeigersinn). Distanz Dartmouth-St Peter Port: ~110 nm
+Plane mit Neap-Tide für schwächere Ströme (max. 2-3 kn in Kanälen). Reeds warnt vor starken Gezeiten um Guernsey und Bretagne (Ebbe/Flut-Rotation anti-uhrzeigersinn). Distanz Dartmouth-St Peter Port: ~110 M
 
 - [Classic Channel Regatta](https://www.classic-channel-regatta.eu)
 - [JCH Rating Certificate Lucy](https://www.jch-online.org/show_certif_OK.php?Nom_Bateau=LUCY+Co+666&lang=anglais)

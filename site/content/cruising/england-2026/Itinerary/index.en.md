@@ -37,7 +37,7 @@ The legs are listed under [Planning](#provisional-plan).
 - The start and end of my 2026 sailing leave are fixed: departure is in early June, and by the end of August I want to be back home in Hamburg.
 Whether [Lucy](/en/lucy/boat/) will be back in Hamburg too, or remain in England, is still open, which is why the options below exist.
 
-- On the outward and return passages I would like to sail some longer legs of more than 60 nm, so we will be underway overnight at times. We sail in tidal waters, so it is best to take advantage of the tide and make sure there is enough water under the keel.
+- On the outward and return passages I would like to sail some longer legs of more than 60 M, so we will be underway overnight at times. We sail in tidal waters, so it is best to take advantage of the tide and make sure there is enough water under the keel.
 
 - I am looking for a friendly atmosphere on board. I would like to get to know the country and the people in England and France, and also to sail some regattas. Those will be more spirited, but always relaxed.
 
@@ -114,5 +114,5 @@ See [here](https://www.bednblue.com/sailing-distance-calculator?cruisingSpeed=5&
 
 - Sea miles & days:
   - 50 days at sea, including 5 days as skipper.
-  - 2,500 nautical miles, including at least 1,250 nm in tidal waters.
-  - 5 passages over 60 nm, including 2 as skipper and 2 with night sailing.
+  - 2,500 nautical miles, including at least 1,250 M in tidal waters.
+  - 5 passages over 60 M, including 2 as skipper and 2 with night sailing.

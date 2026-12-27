@@ -13,16 +13,16 @@ tags:
 
 ## Übersicht
 
-Zwischen Hamburg und Lymington liegen mindestens 470 nm. Vermutlich werden es ca. 30% mehr, also ca. 600 nm.
-Das ist in 10-14 Tagen gut zu schaffen. Es sind einige längere Passagen mit mehr als 60nm dabei. Es geht also auch einmal in die Nacht, bzw. starten wir nachts um im Hellen anzukommen. Nach nächtlichen Passagen ist ein Ruhetag vorgesehen. Während der Passagen wechseln wir uns ab und es kann geschlafen werden.
+Zwischen Hamburg und Lymington liegen mindestens 470 M. Vermutlich werden es ca. 30% mehr, also ca. 600 M.
+Das ist in 10-14 Tagen gut zu schaffen. Es sind einige längere Passagen mit mehr als 60 M dabei. Es geht also auch einmal in die Nacht, bzw. starten wir nachts um im Hellen anzukommen. Nach nächtlichen Passagen ist ein Ruhetag vorgesehen. Während der Passagen wechseln wir uns ab und es kann geschlafen werden.
 
 Die genannten Häfen sind die bevorzugten Etappenhäfen, andere oder weitere sind möglich
 
 ## Häfen nach Entfernung von Hamburg
 
-Die Häfen sind nach aufsteigender Seemeilen-Entfernung von Hamburg (Elbe-Position) sortiert, basierend auf Reeds Marine Distance Tables und Nautical Almanac. Hamburg selbst hat 0 nm. Brunsbüttel liegt flussabwärts in der Elbe. Helgoland ist ca. 45 nm nordwestlich, Borkum ca. 165 nm. Die weiteren Entfernungen folgen Standard-Reeds-Tabellen für Nordsee-Routen.
+Die Häfen sind nach aufsteigender Seemeilen-Entfernung von Hamburg (Elbe-Position) sortiert, basierend auf Reeds Marine Distance Tables und Nautical Almanac. Hamburg selbst hat 0 M. Brunsbüttel liegt flussabwärts in der Elbe. Helgoland ist ca. 45 M nordwestlich, Borkum ca. 165 M. Die weiteren Entfernungen folgen Standard-Reeds-Tabellen für Nordsee-Routen.
 
-| Hafen        | Entfernung (nm) |
+| Hafen        | Entfernung (M)  |
 |--------------|-----------------|
 | Hamburg      | 0               |
 | Brunsbüttel  | 37              |
@@ -39,22 +39,22 @@ Die Häfen sind nach aufsteigender Seemeilen-Entfernung von Hamburg (Elbe-Positi
 
 ## Etappenplanung
 
-| Nr. | Von → Nach              | Ausweichhäfen                       | Luftlinie (nm) | Dauer (4,5kn) |
+| Nr. | Von → Nach              | Ausweichhäfen                       | Luftlinie (M)  | Dauer (4,5kn) |
 |-----|-------------------------|-------------------------------------|----------------|---------------|
-| 0   | Hamburg → Brunsbüttel   | Cuxhaven (35 nm)                    | 38             | 8,4 h         |
-| 1   | Brunsbüttel → Helgoland | Wilhelmshaven (50 nm)               | 47             | 10,4 h        |
-| 2   | Helgoland → Borkum      | Wangerooge (30 nm)                  | 56             | 12,4 h        |
-| 3   | Borkum → Ijmuiden       | Norderney (20 nm)                   | 80             | 17,8 h        |
-| 4   | Ijmuiden → Oostende     | Den Helder (40 nm)                  | 100            | 22,2 h        |
-| 5   | Oostende → Dover        | Zeebrugge (10 nm)                   | 70             | 15,6 h        |
-| 6   | Dover → Brighton        | Ramsgate (15 nm)                    | 52             | 11,6 h        |
-| 7   | Brighton → Lymington    | Newhaven (10 nm), Eastbourne (5 nm) | 70             | 15,6 h        |
+| 0   | Hamburg → Brunsbüttel   | Cuxhaven (35 M)                     | 38             | 8,4 h         |
+| 1   | Brunsbüttel → Helgoland | Wilhelmshaven (50 M)                | 47             | 10,4 h        |
+| 2   | Helgoland → Borkum      | Wangerooge (30 M)                   | 56             | 12,4 h        |
+| 3   | Borkum → Ijmuiden       | Norderney (20 M)                    | 80             | 17,8 h        |
+| 4   | Ijmuiden → Oostende     | Den Helder (40 M)                   | 100            | 22,2 h        |
+| 5   | Oostende → Dover        | Zeebrugge (10 M)                    | 70             | 15,6 h        |
+| 6   | Dover → Brighton        | Ramsgate (15 M)                     | 52             | 11,6 h        |
+| 7   | Brighton → Lymington    | Newhaven (10 M), Eastbourne (5 M)   | 70             | 15,6 h        |
 
-Etappenplanung für eine 3-Personen-Crew auf der Contessa 32 Lucy (Tiefgang 1,65 m) mit Start am 1. Juni 2026. Alle Entfernungen sind Luftlinien aus den Distanztafeln des Reeds Nautical Almanac 2026. Dauer basiert auf 4,5 kn Durchschnittsgeschwindigkeit. Ausweichhäfen sind bei jedem Wetter erreichbar (z.B. Schleusenhäfen oder tiefe Zugänge). Gesamtdistanz ca. 650 nm, machbar in 10-12 Tagen bei günstigem Wetter.
+Etappenplanung für eine 3-Personen-Crew auf der Contessa 32 Lucy (Tiefgang 1,65 m) mit Start am 1. Juni 2026. Alle Entfernungen sind Luftlinien aus den Distanztafeln des Reeds Nautical Almanac 2026. Dauer basiert auf 4,5 kn Durchschnittsgeschwindigkeit. Ausweichhäfen sind bei jedem Wetter erreichbar (z.B. Schleusenhäfen oder tiefe Zugänge). Gesamtdistanz ca. 650 M, machbar in 10-12 Tagen bei günstigem Wetter.
 
 ### Aufschlag für Segeln
 
-Typischer Aufschlag für Strömung (1-2 kn Nordsee-Ströme ), Wind (Gegenwind 20-30% länger) und Wellen (1-2 m Höhe): +30% auf Reeds-Distanzen (effektive Segeldistanz). Beispiel: Hamburg-Helgoland 45 nm → 58 nm real.
+Typischer Aufschlag für Strömung (1-2 kn Nordsee-Ströme ), Wind (Gegenwind 20-30% länger) und Wellen (1-2 m Höhe): +30% auf Reeds-Distanzen (effektive Segeldistanz). Beispiel: Hamburg-Helgoland 45 M → 58 M real.
 
 ## Route
 
