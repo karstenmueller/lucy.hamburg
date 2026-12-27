@@ -3,6 +3,18 @@
 Create site:
 > hugo new site site
 
+## Branches and deployment
+
+- Work happens on `dev` (or on a branch merged into `dev`).
+- `main` only changes through pull requests from `dev`; the `Build` check must pass.
+- Merging into `main` deploys the site.
+- Use merge commits, not squash, so that `dev` and `main` do not diverge.
+
+~~~shell
+git push origin dev
+gh pr create --base main --head dev
+~~~
+
 ## Hugo modules
 
 Initialize the site:
