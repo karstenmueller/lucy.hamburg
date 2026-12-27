@@ -19,7 +19,7 @@ In “Die Hundeblume”, Wolfgang Borchert writes of his view across the Elbe fr
 {{< alert quote-left >}}
 And when we stand in the evening on the gently swaying pontoons – on those grey days – we say: Elbe! And we mean: life! We mean: you and I. We say, shout, sigh: Elbe – and we mean: the world! Elbe, we say, we who hope, we who hunger.
 {{< /alert >}}
-Wolfgang Borchert, from: <a href="[https://projekt-gutenberg.org/authors/wolfgang-borchert/books/die-hundeblume/chapter/13/](https://projekt-gutenberg.org/authors/wolfgang-borchert/books/die-hundeblume/chapter/13/">Die Elbe</a> in “Die Hundeblume”
+Wolfgang Borchert, from: <a href="https://projekt-gutenberg.org/authors/wolfgang-borchert/books/die-hundeblume/chapter/13/">Die Elbe</a> in “Die Hundeblume”
 
 {{< carousel images="elbe-*.jpeg" interval="2000" aspectRatio="4-3" >}}
 
