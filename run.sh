@@ -33,7 +33,7 @@ start_hugo() {
     hugo mod get -u
     hugo mod get github.com/karstenmueller/hugo-gpx-module@main  # neuester Stand von main
     hugo mod tidy
-    hugo server --watch --disableFastRender --cleanDestinationDir --forceSyncStatic --minify --logLevel info
+    hugo server --watch --disableFastRender --cleanDestinationDir --forceSyncStatic --minify --logLevel info --buildDrafts=true --openBrowser=true
     popd
 }
 
