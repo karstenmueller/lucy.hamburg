@@ -6,7 +6,7 @@ slug: "segeln"
 heroStyle: Background
 ---
 
-{{< figure src="featured.png" title="splash" width="400">}}
+{{< figure src="featured.jpg" title="splash" width="400">}}
 
 ## Was ich am Segeln liebe
 
@@ -24,7 +24,7 @@ heroStyle: Background
 
 {{< video
     src="featured.mov"
-    poster="featured.png"
+    poster="featured.jpg"
     muted=true
 >}}
 

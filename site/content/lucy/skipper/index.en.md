@@ -5,7 +5,7 @@ slug: "sailing"
 heroStyle: Background
 ---
 
-{{< figure src="featured.png" title="splash" width="400">}}
+{{< figure src="featured.jpg" title="splash" width="400">}}
 
 ## What I Love About Sailing
 
