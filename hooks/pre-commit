@@ -1,0 +1,12 @@
+#!/bin/sh
+# Downscale staged photos and remove their GPS data before they are committed.
+# Activate once per clone with: ./hooks/setup.sh
+
+git diff --cached --name-only --diff-filter=ACMR | grep -qiE '\.(jpe?g|png)"?$' || exit 0
+
+python="$(git rev-parse --git-common-dir)/image-venv/bin/python"
+if ! "$python" -c 'import PIL' 2>/dev/null; then
+    echo "Images cannot be checked for GPS data. Run ./hooks/setup.sh first." >&2
+    exit 1
+fi
+exec "$python" hooks/optimize_images.py --staged
