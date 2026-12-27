@@ -1,0 +1,6 @@
+# Internal links only: external sites must not be able to fail a pull request.
+DirectoryPath: "site/public"
+CheckExternal: false
+IgnoreDirectoryMissingTrailingSlash: true
+IgnoreAltMissing: true
+IgnoreAltEmpty: true
