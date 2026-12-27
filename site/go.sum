@@ -1,6 +1,4 @@
-github.com/karstenmueller/hugo-gpx-module v0.0.7-0.20261205235408-4d0f4ee64d02 h1:4q9TcojbY1ObqK0eKl/cKAfNar510zYHBu9yNdwzGiw=
-github.com/karstenmueller/hugo-gpx-module v0.0.7-0.20261205235408-4d0f4ee64d02/go.mod h1:ejs1pR/eFMi+EK2SGTYVbPngO+LhcMAdaEzMirZ7vT0=
-github.com/karstenmueller/hugo-gpx-module v0.0.7 h1:Oh9ffrscHvwdC3UaAjse8+cPvU/y/vSUWEJ6dM3p5gU=
-github.com/karstenmueller/hugo-gpx-module v0.0.7/go.mod h1:ejs1pR/eFMi+EK2SGTYVbPngO+LhcMAdaEzMirZ7vT0=
+github.com/karstenmueller/hugo-gpx-module v0.0.8 h1:g3S+olMWY6MwQxP9J7vYM+LTNHqnKvlA7RMiiOPAyOs=
+github.com/karstenmueller/hugo-gpx-module v0.0.8/go.mod h1:ejs1pR/eFMi+EK2SGTYVbPngO+LhcMAdaEzMirZ7vT0=
 github.com/nunocoracao/blowfish/v3 v3.12.0 h1:SV6fSWcIhUmyzyIg91cibV6uln2JFtEAxiNO1qUqO8w=
 github.com/nunocoracao/blowfish/v3 v3.12.0/go.mod h1:8lJwR95VgcyWDhjKvUJMdOQXogrmhYSxkWh4ogSJfCg=
