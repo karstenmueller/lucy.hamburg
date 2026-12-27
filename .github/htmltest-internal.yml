@@ -4,3 +4,4 @@ CheckExternal: false
 IgnoreDirectoryMissingTrailingSlash: true
 IgnoreAltMissing: true
 IgnoreAltEmpty: true
+IgnoreInternalEmptyHash: true # theme buttons use href="#"
