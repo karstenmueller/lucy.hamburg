@@ -107,7 +107,7 @@ before they are committed. Activate it once per clone:
 ./hooks/setup.sh
 ~~~
 
-The original of every changed file is kept in `.git/image-originals/`.
+Files are overwritten in place, so keep originals outside this folder if you need them.
 
 ## terraform
 

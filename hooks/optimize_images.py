@@ -9,13 +9,12 @@ Usage:
   JPEGs are saved with quality 82 and without EXIF, PNGs stay PNG.
 - GPS data is removed from all other JPEGs without recompressing them.
 
-Running the script again changes nothing. Originals of changed files are kept in
-.git/image-originals/.
+Files are overwritten in place; no copy of the original is kept. Running the script
+again changes nothing.
 """
 
 import io
 import os
-import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -39,18 +38,6 @@ def git(*args):
 
 def images(names):
     return [Path(n) for n in names.split("\0") if Path(n).suffix.lower() in SUFFIXES]
-
-
-def backup(path):
-    """Keep the first original of a file; add a number if another version follows."""
-    folder = Path(git("rev-parse", "--git-common-dir").strip()) / "image-originals"
-    target = folder / path.name if path.is_absolute() else folder / path
-    target.parent.mkdir(parents=True, exist_ok=True)
-    candidate, number = target, 1
-    while candidate.exists():
-        candidate = target.with_name(f"{target.stem}-{number}{target.suffix}")
-        number += 1
-    shutil.copy2(path, candidate)
 
 
 def has_gps(raw):
@@ -167,7 +154,6 @@ def optimize(path):
         return False
     if has_gps(out):
         raise RuntimeError(f"{path}: GPS data is still present")
-    backup(path)
     path.write_bytes(out)
     print(f"{path}: {action}, {len(raw) / 1e6:.2f} -> {len(out) / 1e6:.2f} MB")
     return True
