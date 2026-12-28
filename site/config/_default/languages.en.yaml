@@ -14,4 +14,5 @@ params:
     headline: ⛵️ Ahoy! This is about sailing Contessa 32 Lucy.{{< rawhtml >}} Current position <a href="/en/position">here.</a>{{< /rawhtml >}}
     links:
       - instagram: "https://www.instagram.com/sailing.lucy"
+      - facebook: "https://www.facebook.com/sailinglucyhamburg/"
       - email: "mailto:skipper@lucy.hamburg"
